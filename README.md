@@ -35,6 +35,6 @@ I am a **B.Tech Computer Science student** at **Asansol Engineering College** an
 
 ### 🤝 Let's Connect
 <p align="left">
-<a href="https://linkedin.com/in/viveknonia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Vivek Nonia LinkedIn" height="30" width="40" /></a>
-<a href="mailto:iot23.viveknonia.33@gmail.com"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" /></a>
+<a href="https://linkedin.com/in/viveknonia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Vivek Nonia LinkedIn" height="30" width="40" /> </a>
+<a href="mailto:iot23.viveknonia.33@gmail.com"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" /> </a>
 </p>
